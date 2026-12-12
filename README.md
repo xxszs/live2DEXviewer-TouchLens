@@ -2,7 +2,7 @@
   <img src="assets/touchlens.svg" width="88" alt="TouchLens">
 </p>
 <h1 align="center">TouchLens</h1>
-<p align="center">在桌宠上找到可点击的位置，查看下一步能去哪里，点错时退回去。</p>
+<p align="center">加强你的live2DEXviewer。</p>
 <p align="center"><b>简体中文</b> · <a href="README.en.md">English</a> · <a href="docs/guide.md">使用指南</a> · <a href="CHANGELOG.md">更新记录</a></p>
 
 不过是我已厌倦了live2DEXviewer原本的慢吞吞动画和无法取消的超大后摇！！！
