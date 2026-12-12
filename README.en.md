@@ -3,9 +3,19 @@
 <p align="center">Find interactive areas, follow model transitions and undo recent taps.</p>
 <p align="center"><a href="README.md">简体中文</a> · <b>English</b> · <a href="NOTICE.md">Distribution status</a></p>
 
-**1.4.0 · Windows x64 · Tested Steam build of Live2DViewerEX 2026.11.20**
+'m just sick and tired of Live2DViewerEX's painfully slow animations and ridiculously long, unskippable animation locks!!!
 
-TouchLens is an unofficial extension with a panel inside the viewer and a separate Windows controller. The interface is in Chinese. This repository is intended for private use pending permission review. It uses internal viewer interfaces and modifies two loading manifests. No open-source license has been selected.
+Made with AI (literally everything except these two sentences was written by AI).
+✨ Key Features
+- Real-time detection of interactive areas
+- Automatic recognition of taps, swipes, and long presses
+- Switch between centered buttons and bounding boxes
+- Adjustable animation speed from 0.25× to 4×
+- Pause, replay, seek, and stop animations
+- Stage analysis and navigation
+- Undo the last 1–3 clicks
+- Built-in floating control panel
+I wouldn't recommend reading anything below this point..............................
 
 ## Quick start
 
