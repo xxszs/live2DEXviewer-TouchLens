@@ -5,9 +5,10 @@
 <p align="center">在桌宠上找到可点击的位置，查看下一步能去哪里，点错时退回去。</p>
 <p align="center"><b>简体中文</b> · <a href="README.en.md">English</a> · <a href="docs/guide.md">使用指南</a> · <a href="CHANGELOG.md">更新记录</a></p>
 
-**1.4.0　·　Windows x64　·　Steam 版 Live2DViewerEX 2026.11.20 指定构建**
+不过是我已厌倦了live2DEXviewer原本的慢吞吞动画和无法取消的超大后摇！！！
+ai制作（除了这两句全是ai写的）
 
-TouchLens 是非官方桌宠扩展。内置面板和独立控制台共用一份模型状态。装好扩展后，关掉控制台也能在桌宠上操作。
+TouchLens 是非官方扩展。内置面板和独立控制台共用一份模型状态。装好扩展后，关掉控制台也能在原程序上操作。
 
 > **分发状态**　当前按私有项目整理。源码依赖宿主内部接口，安装时会更改两份加载清单。公开分发授权尚未确认，请先阅读[权限与第三方说明](NOTICE.md)。
 
