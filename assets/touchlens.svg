@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="TouchLens">
+  <defs>
+    <linearGradient id="bg" x2=".85" y2="1">
+      <stop stop-color="#123644"/><stop offset="1" stop-color="#081a2b"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1=".1" x2=".94" y2=".9">
+      <stop stop-color="#90ffe0"/><stop offset="1" stop-color="#0bc1bb"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="124" height="124" rx="31" fill="url(#bg)"/>
+  <path d="M81 81l22 22" fill="none" stroke="#edfafa" stroke-linecap="round" stroke-width="13"/>
+  <circle cx="56" cy="56" r="34" fill="none" stroke="url(#ring)" stroke-width="11"/>
+  <circle cx="56" cy="56" r="12" fill="#ffb560"/>
+  <circle cx="96" cy="23" r="7" fill="#edfafa"/>
+</svg>
